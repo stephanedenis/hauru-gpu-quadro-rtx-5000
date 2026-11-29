@@ -2,7 +2,7 @@
 
 > **En une phrase.** Deux Quadro RTX 5000 reliées par NVLink, sans écran branché, exclusivement dédiées au calcul CUDA et à Drave ; le GPU 0 est plafonné à 180 W pour contenir sa température.
 
-**Fiche autonome** : tout ce qui est nécessaire pour identifier, diagnostiquer, remplacer et remettre en service ce composant de **Hauru** sans Internet. Dernière vérification : **2026-11-28** — openSUSE Tumbleweed (snapshot 20260919), noyau `7.2.6-1-default`.
+**Fiche autonome** : tout ce qui est nécessaire pour identifier, diagnostiquer, remplacer et remettre en service ce composant de **Hauru** sans Internet. Dernière vérification : **2026-11-29** — openSUSE Tumbleweed (snapshot 20260919), noyau `7.2.6-1-default`.
 
 > ⚠️ Les cartes sont **réservées à Drave** : tout serveur d'inférence local (`ollama`, `llama-server`) est arrêté par `hauru-gpu-guard`. Ne pas relancer un service GPU sans accord explicite.
 >
@@ -169,7 +169,7 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 
 ## 9. Journal des interventions
 
-## 2026-11-28 — création de la fiche
+## 2026-11-29 — création de la fiche
 
 - `nvidia-smi` OK sur les deux cartes, pilote `580.196.07`, NVLink `NV1` à 25,781 Go/s.
 - GPU 0 plafonné à 180 W, GPU 1 à 230 W ; températures au repos 31 °C / 29 °C.
@@ -190,5 +190,5 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 > [`references/`](references/) avec leurs empreintes SHA-256 : si un lien
 > externe meurt, la copie locale reste la source de vérité.
 
-*Fiche générée le 2026-11-28 — toute modification manuelle doit être reportée dans
+*Fiche générée le 2026-11-29 — toute modification manuelle doit être reportée dans
 le générateur `scripts/hardware/cartes/` du dépôt parent.*
