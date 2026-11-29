@@ -47,8 +47,8 @@ Chaque carte est alimentée par le connecteur PCIe de la carte mère ; vérifier
 | **Tensor cores** | 384 par carte (2e génération) |
 | **RT cores** | 48 par carte |
 | **Mémoire** | 16 Go GDDR6, bus 256 bits, 448 Go/s |
-| **TDP** | 230 W par carte (limite constructeur) |
-| **Connecteurs** | 4× DisplayPort 1.4 + 1× VirtualLink USB-C (non utilisés) |
+| **Puissance** | **230 W TGP** par carte ; **265 W** de consommation totale de la carte (datasheet) |
+| **Connecteurs** | 4× DisplayPort 1.4 + 1× VirtualLink USB-C (non utilisés) ; alimentation par câble **8 broches → 2× 6 broches** |
 | **NVLink** | 1 pont 2 voies, 25,781 Go/s par lien (50 Go/s bidirectionnel) |
 | **PCIe** | Gen3 ×16 (le lien descend en Gen1 au repos : `nvidia-smi` l'affiche) |
 | **Refroidissement** | Turbine simple, ventilateur automatique |
@@ -164,7 +164,7 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 |---|---|---|
 | Datasheet NVIDIA Quadro RTX 5000 | spécifications, sorties, alimentation | `nvidia-quadro-rtx-5000-datasheet.pdf` |
 | Guide d'installation rapide Quadro RTX | alimentation, connecteurs, montage | `nvidia-quadro-rtx-qsg.pdf` |
-| Guide d'installation NVIDIA Linux | installation, DKMS, Secure Boot | `nvidia-linux-installation-guide.pdf` |
+| Notes de version pilote 580.196.07 | correctifs, noyaux supportés | `nvidia-driver-580.196.07-release-notes.pdf` |
 | Chantier MOK du dépôt parent | reconstruction et enrôlement | `lien-equipment-hauru-mok.md` |
 
 ## 9. Journal des interventions
